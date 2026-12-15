@@ -17,7 +17,7 @@
 # # # load_dotenv()
 
 # # # # SECURITY FIX: Load token from environment variable
-# # # BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "8265225093:AAEbddlVpDJBcOqNUJYWb0hNfO8BgGBuhLw")
+# # # BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "REPLACE_WITH_ENV_TELEGRAM_BOT_TOKEN")
 # # # AI_API_KEY = os.getenv("AI_API_KEY", "")
 
 # # # # Setup logging
